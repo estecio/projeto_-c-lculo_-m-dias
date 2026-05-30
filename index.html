@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Médias</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🎓 Sistema de Gestão Escolar - Calculadora de Médias Anuais</h2>
+
+    <div class="form-area">
+
+    <div class="campo">
+        <label>Selecione a Matéria</label>
+        <select id="materia">
+        <option value="">Escolha</option>
+        <option>Português</option>
+        <option>Matemática</option>
+        <option>História</option>
+        <option>Geografia</option>
+        <option>Ciências</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label>Selecione o Bimestre</label>
+        <select id="bimestre">
+        <option value="">Escolha</option>
+        <option>1º</option>
+        <option>2º</option>
+        <option>3º</option>
+        <option>4º</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label>Nota (0.0 a 10.0)</label>
+        <input type="number" id="nota" step="0.1" placeholder="0.0">
+    </div>
+
+    <div class="campo">
+        <label>Observação</label>
+        <input type="text" id="observacao" placeholder="Observação">
+    </div>
+
+    <button class="btn" id="btnAdicionar">
+        Adicionar Nota +
+    </button>
+
+    </div>
+
+    <table>
+
+      <thead>
+        <tr>
+        <th>Matéria</th>
+          <th>1º Bimestre</th>
+          <th>2º Bimestre</th>
+          <th>3º Bimestre</th>
+          <th>4º Bimestre</th>
+          <th>Média Final</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <!-- VAZIO PARA O JAVASCRIPT -->
+      <tbody id="tabelaNotas">
+
+      </tbody>
+
+    </table>
+
+    <div class="media-geral">
+      Média Geral da Turma:
+      <span id="mediaTurma">0.0</span>
+    </div>
+
+  </div>
+
+  <script src="./main.js"></script>
+
+</body>
+</html>>
